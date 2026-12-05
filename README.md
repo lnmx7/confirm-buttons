@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/confirm-buttons)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Moderation` `Buttons` `Confirmation` `Kick` `Bot` `Code`
 
 ## 🚀 Setup
