@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/confirm-buttons)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Moderation` `Buttons` `Confirmation` `Kick` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Moderation` `Buttons` `Confirmation` `Kick` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `kick.js` file inside the `commands` folder
