@@ -2,7 +2,7 @@
 
 > A /kick slash command that asks for a button confirmation before kicking, with a 30 second timeout, permission checks and a check that the member can be kicked. A ready pattern for any dangerous command (ban, purge, reset).
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/confirm-buttons)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/confirm-buttons)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Moderation` `Buttons` `Confirmation` `Kick` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`kick.js`](kick.js).
 أمر سلاش /kick يطلب تأكيد بزر قبل تنفيذ الطرد، مع مهلة 30 ثانية وفحص الصلاحيات وأن العضو قابل للطرد. نمط جاهز لأي أمر خطير (حظر، مسح، إعادة ضبط).
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/confirm-buttons/releases)
